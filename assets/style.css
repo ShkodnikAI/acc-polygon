@@ -1,0 +1,20 @@
+/* acc-polygon — синтетический сайт-полигон АСС */
+* { box-sizing: border-box; }
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+  color: #1d2733;
+  background: #f7f5f0;
+}
+header { border-bottom: 2px solid #9a7b4f; padding: 16px 0 8px; }
+h1 { font-size: 1.6em; margin: 0 0 8px; }
+h2 { color: #7a5c2e; }
+nav a { margin-right: 12px; color: #9a7b4f; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; margin: 16px 0; background: #fff; }
+th, td { border: 1px solid #d8d2c4; padding: 8px 10px; text-align: left; }
+th { background: #ece5d8; }
+article { background: #fff; padding: 12px 16px; margin: 12px 0; border-left: 3px solid #9a7b4f; }
+footer { margin-top: 32px; font-size: 0.85em; color: #7c7566; border-top: 1px solid #d8d2c4; padding-top: 8px; }
